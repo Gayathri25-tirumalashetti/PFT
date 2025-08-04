@@ -1,0 +1,335 @@
+/* ==========================
+   1. GLOBAL RESET & VARIABLES
+   ========================== */
+:root {
+    --primary-color: #2d3e50;
+    --secondary-color: #ffd700;
+    --light-bg: #f9f9f9;
+    --dark-text: #333;
+    --light-text: #fff;
+    --card-bg: #fff;
+    --shadow: 0 2px 8px rgba(0,0,0,0.1);
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: var(--light-bg);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* ==========================
+   2. HEADER & NAVIGATION
+   ========================== */
+header {
+    background: var(--primary-color);
+    color: var(--light-text);
+    padding: 15px 0;
+    box-shadow: var(--shadow);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.PFT-logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+nav ul li a {
+    color: var(--light-text);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 5px;
+    transition: var(--transition);
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background: var(--light-text);
+    color: var(--primary-color);
+}
+
+/* ==========================
+   3. HERO SECTION
+   ========================== */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('finance-bg.jpg') no-repeat center/cover;
+    color: var(--light-text);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background: #ffb700;
+}
+
+/* ==========================
+   4. FEATURES SECTION
+   ========================== */
+.features {
+    text-align: center;
+    padding: 50px 20px;
+    background: var(--card-bg);
+}
+
+.features h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.feature-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #f0f0f0;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ==========================
+   5. HOW IT WORKS
+   ========================== */
+.how-it-works {
+    background: #f7f9fc;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.step {
+    background: var(--card-bg);
+    padding: 20px;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.step:hover {
+    transform: translateY(-5px);
+}
+
+/* ==========================
+   6. CTA SECTION
+   ========================== */
+.cta {
+    background: var(--primary-color);
+    color: var(--light-text);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.cta h2 {
+    margin-bottom: 20px;
+}
+
+.cta .btn {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* ==========================
+   7. TRACKER PAGE
+   ========================== */
+.tracker-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.tracker-intro {
+    text-align: center;
+    padding: 30px 20px;
+    background: #e8f5e9;
+    color: var(--primary-color);
+}
+
+.tracker-page {
+    flex: 1;
+    width: 85%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.summary, .form, .history {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+button {
+    background: var(--primary-color);
+    color: var(--light-text);
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+button:hover {
+    background: #1e2b38;
+}
+
+/* ==========================
+   8. FORMS (LOGIN & SIGNUP)
+   ========================== */
+.signup-container, .login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-box, .login-box {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    width: 350px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.signup-box:hover, .login-box:hover {
+    transform: translateY(-3px);
+}
+
+.signup-box form, .login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.signup-box input, .login-box input {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.signup-box button, .login-box button {
+    background: var(--primary-color);
+    color: var(--light-text);
+}
+
+/* ==========================
+   9. ABOUT PAGE
+   ========================== */
+.about-container {
+    flex: 1;
+    width: 85%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.about-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-card {
+    background: var(--card-bg);
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ==========================
+   10. FOOTER
+   ========================== */
+footer {
+    background: var(--primary-color);
+    color: var(--light-text);
+    text-align: center;
+    padding: 12px;
+    margin-top: auto;
+}
+
+/* ==========================
+   11. RESPONSIVE DESIGN
+   ========================== */
+@media (max-width: 768px) {
+    .feature-list, .steps, .tracker-page {
+        grid-template-columns: 1fr;
+    }
+}

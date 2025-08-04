@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker</title>
+    <link rel="stylesheet" href="tracker.css">
+</head>
+<body class="tracker-body">
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="logo.png" alt="Personal Finance Tracker Logo" class="PFT-logo">
+                <span class="logo-text">PFT</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="tracker.html" class="active">Tracker</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Signup</a></li>
+               
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INTRO SECTION -->
+    <section class="tracker-hero">
+        <div class="hero-content">
+            <h1>Personal Finance Tracker</h1>
+            <p>Effortlessly manage your <strong>income</strong> and <strong>expenses</strong> while keeping track of your <strong>balance</strong> anytime, anywhere.</p>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="tracker-container">
+
+        <!-- Add Transaction Form -->
+        <section class="card form-section">
+            <h2>Add Transaction</h2>
+            <form>
+                <input type="text" placeholder="Description (e.g. Salary, Groceries)" required>
+                <input type="number" placeholder="Amount" required>
+                <select required>
+                    <option value="">Select Type</option>
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+                <select required>
+                    <option value="">Select Category</option>
+                    <option value="food">Food 🍔</option>
+                    <option value="transport">Transport 🚗</option>
+                    <option value="shopping">Shopping 🛍</option>
+                    <option value="bills">Bills 💡</option>
+                    <option value="entertainment">Entertainment 🎬</option>
+                    <option value="other">Other 📌</option>
+                </select>
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+
+        <!-- Summary -->
+        <section class="card summary-section">
+            <h2>Summary</h2>
+            <div class="summary-box">
+                <p><strong>Total Income:</strong> ₹</p>
+                <p><strong>Total Expenses:</strong> ₹</p>
+                <p><strong>Balance:</strong> ₹</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Personal Finance Tracker | Designed with ❤️</p>
+    </footer>
+
+</body>
+</html>
